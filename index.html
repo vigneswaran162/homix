@@ -1,0 +1,524 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="style.css">
+
+  <title>HOMIX</title>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=places"></script>
+
+</head>
+
+<body>
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top px-5">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#"><img width="30" height="30"
+            src="https://img.icons8.com/ios-filled/50/broom.png" alt="broom" /> homix</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+          aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page" href="#home">Home</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#services">serivces</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">about us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">contact us</a>
+            </li>
+            <!-- <li class="nav-item">
+              <a class="nav-link button1" href="#"><i class="fa-solid fa-phone fa-beat"></i> 9629108882</a>
+            </li> -->
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section id="home">
+      <div class="container">
+        <div class="row section">
+          <div class="col-md-7 col-sm-12 home-content">
+
+            <h2>Clean, <span>Pack</span> , Shift — We <span>Do</span> It All <span>Do</span> Care</h2>
+            <p>
+              We’re your trusted partner for keeping your home clean, organized, and moving smoothly. Whether it’s
+              cleaning, packing, or shifting, we’ve got you covered.
+              With our trained team and eco-friendly products, we ensure your space looks fresh and feels like new. Let
+              us handle the hard work and take the stress out of your next move or cleanup.
+            </p>
+
+            <div>
+              <a href="#services" class="button mx-3">DISCOVER MORE</a>
+
+              <button class="btn1" id="QuoteBtn"> GET A QUOTE </button>
+            </div>
+          </div>
+          <div class="col-md-5 p-5  col-sm-12 hide-box">
+            <img src="/Assets/12.png" class="img-fluid" alt="">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="row d-flex align-items-center justify-content-center p-5">
+          <div class="col-md-10 text-center mb-3">
+            <h2>Why Choose Us ?</h2>
+          </div>
+          <div class="col-md-10 box">
+            <div class="box-contain">
+              <div class="img">
+                <img src="/Assets/icons8-rupee-64.png" class="img-fluid img-pic" alt="">
+              </div>
+              <div class="contain-text">
+                <h6>Affordable pricing</h6>
+              </div>
+            </div>
+            <div class="box-contain">
+              <div class="img">
+                <img src="/Assets/icons8-man-64.png" class="img-fluid img-pic" alt="">
+              </div>
+              <div class="contain-text">
+                <h6>Trusted professionals</h6>
+              </div>
+            </div>
+            <div class="box-contain">
+              <div class="img">
+                <img src="/Assets/icons8-time-50.png" class="img-fluid img-pic" alt="">
+              </div>
+              <div class="contain-text">
+                <h6>On-time service</h6>
+              </div>
+            </div>
+            <div class="box-contain">
+              <div class="img">
+                <img src="/Assets/icons8-protect-50.png" class="img-fluid img-pic" alt="">
+              </div>
+              <div class="contain-text">
+                <h6>Safe handling of belongings</h6>
+              </div>
+            </div>
+            <div class="box-contain">
+              <div class="img">
+                <img src="/Assets/icons8-heart-50.png" class="img-fluid img-pic" alt="">
+              </div>
+              <div class="contain-text">
+                <h6>Customer satisfaction</h6>
+              </div>
+            </div>
+            <div class="box-contain">
+              <div class="img">
+                <img src="/Assets/icons8-box-50.png" class="img-fluid img-pic" alt="">
+              </div>
+              <div class="contain-text">
+                <h6>Fast Packing</h6>
+              </div>
+            </div>
+            <div class="box-contain">
+              <div class="img">
+                <img src="/Assets/icons8-in-transit-50.png" class="img-fluid img-pic" alt="">
+              </div>
+              <div class="contain-text">
+                <h6>Fast Delivery</h6>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section id="services">
+      <div class="container p-5 mt-5">
+        <div class="row text-center">
+          <h2 class="mb-5">Our Services</h2>
+          <div class="col-md-12 grid-contain ">
+            <div class="card">
+              <img src="/Assets/shifting.jpg" class="img-fluid" alt="">
+              <div class="card__content">
+                <p class="card__title">Home and Office Shifting</p>
+                <p class="card__description mb-2">We provide expert Packing & Unpacking Services to make relocation stress-free and ensure the safety of your goods. Our skilled team handles all types of household and industrial items systematically, with utmost care, delivering fast, reliable, and damage-free packing services .</p>
+                <a class="btn-read" href="/packer.html">Read More</a>
+
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="/Assets/house.png" class="img-fluid" alt="">
+              <div class="card__content">
+                <p class="card__title">Loading and Unloading</p>
+               <p class="card__description">Homix is a trusted name in the Packers and Movers industry, offering reliable door-to-door moving and professional loading & unloading services. Our skilled team ensures the safe and secure transport of your goods, with flexible options tailored to your schedule and budget.</p>
+                     <a class="btn-read" href="/packer.html">Read More</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="/Assets/floor.jpg" class="img-fluid" alt="">
+              <div class="card__content">
+                <p class="card__title">Full House Cleaning</p>
+                <p class="card__description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                  tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                  ullamco.</p>
+                        <a class="btn-read" href="/cleaning.html">Read More</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="/Assets/kitchen.jpg" class="img-fluid" alt="">
+              <div class="card__content">
+                <p class="card__title">Kitchen Cleaning</p>
+                <p class="card__description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                  tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                  ullamco.</p>
+                    <a class="btn-read" href="/cleaning.html">Read More</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="/Assets/bedroom.jpg" class="img-fluid" alt="">
+              <div class="card__content">
+                <p class="card__title">Bed Room Cleaning</p>
+                <p class="card__description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                  tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                  ullamco.</p>
+                    <a class="btn-read" href="/cleaning.html">Read More</a>
+              </div>
+            </div>
+
+            <div class="card">
+              <img src="/Assets/bathroom.jpg" class="img-fluid" alt="">
+              <div class="card__content">
+                <p class="card__title">Bath Room Cleaning</p>
+                <p class="card__description">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
+                  tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation
+                  ullamco.</p>
+                    <a class="btn-read" href="/cleaning.html">Read More</a>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <section id="about" >
+      <div class="container py-5">
+        <div class="row">
+
+          <div class="col-md-5 hide-box">
+
+            <img src="/Assets/box.png" class="img-fluid box-img" alt="">
+            <!-- <div class="row">
+            <div class="col-md-12">
+                <img src="/Assets/cleaning12.jpg"  class="img-fluid img-1 p-3" alt="">
+            </div>
+              <div class="col-md-12">
+                <img src="/Assets/packing12.jpg" class="img-fluid img-1 p-3" alt="">
+            </div>
+          </div> -->
+          </div>
+          <div class="col-md-7 mt-3">
+            <h3 class="mb-3">About Us</h3>
+            <p class="text">
+              We are a team of dedicated experts passionate about making your home cleaner, fresher, and your move
+              completely stress-free. Our goal is simple — to give you peace of mind while we take care of the hard
+              work, whether it’s cleaning, packing, or shifting. <br> <br>
+
+              A clean home is more than just neat and tidy; it’s a place to relax and create memories. That’s why we
+              approach every cleaning job with care and attention to detail. From everyday cleaning to deep cleaning
+              after renovations, we use safe, eco-friendly products to give your home the shine it deserves. <br> <br>
+
+              We also know that moving can be one of life’s most stressful experiences. Sorting, packing, and shifting
+              belongings takes time and energy, and there’s always the worry of damage. With our professional packing
+              and moving services, you can put those worries aside. Our trained team handles everything with care — from
+              delicate items to heavy furniture — ensuring your move is smooth, safe, and on time. <br> <br>
+
+              What makes us different is our customer-first approach. Every home and every move is unique, so we provide
+              flexible, personalized solutions that fit your needs, schedule, and budget. We believe in honesty and
+              transparency — no hidden costs, no surprises. Just reliable service you can trust. <br> <br>
+
+              Above all, we treat every home like our own and every move with the highest care. Many of our customers
+              return to us again and again because they know we deliver quality, reliability, and peace of mind.
+
+              <b>Homix</b>, you don’t just get a service — you get a trusted partner committed to making your life
+              easier, cleaner, and stress-free
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="Quote">
+      <div class="container p-5">
+        <div class="row d-flex align-items-center justify-content-center">
+
+          <div class="col-md-5">
+            <h3 class="mb-3">Get A Free Quote</h3>
+
+              <form id="bookingForm" onsubmit="return submitForm(event)">
+            <div class="row">
+              <div class="col-md-12 mb-2">
+                <label for="name" class="form-label">Name.</label>
+       <input id="name" name="name" type="text" class="form-control form-control-sm" required autocomplete="off"  pattern="[A-Za-z\s]{1,60}" 
+       maxlength="60"title="Only alphabets and spaces are allowed, maximum 60 characters">
+
+          </div>
+
+              <div class=" col-md-12 mb-2">
+                <label for="mobile" class="form-label">Phone No.</label>
+              <input id="mobile" name="mobile" type="tel" class="form-control form-control-sm"  required autocomplete="off"  pattern="\d{10}" maxlength="10"  title="Please enter exactly 10 digits">
+
+              </div>
+
+              <div class=" col-md-12 mb-2">
+                <label for="Date" class="form-label">Date</label>
+                <input id="Date" name="Date" type="date" class="form-control form-control-sm" required  autocomplete="off" >
+              </div>
+              <div class="col-md-12 mb-2">
+                <label for="service" class="form-label">service</label>
+
+
+
+                <select class=" form-select form-select-sm" id="service" name="service" required  autocomplete="off" >
+                  <option value="" disabled selected>Choose a service</option>
+                  <option value="Full House Cleaning">Full House Cleaning </option>
+                  <option value="Kitchen Cleaning">Kitchen Cleaning</option>
+                  <option value="Bed Room Cleaning">Bed Room Cleaning</option>
+                  <option value=">Bed Room Cleaning">Bed Room Cleaning</option>
+                  <option value="packing">Packing</option>
+                  <option value="shifting-local">Shifting — Local</option>
+                  <option value="shifting-long-distance">Shifting — Long distance</option>
+                  <option value="full-service">Full service (clean + pack + shift)</option>
+                </select>
+              </div>
+              <div class="col-md-12 mb-2">
+                <label for="cityFrom" class="form-label">From City</label>
+                <input id="cityFrom" name="cityFrom" type="text" class="form-control form-control-sm" required autocomplete="off" >
+              </div>
+              <div class="col-md-12 mb-4" id="cityToDiv">
+                <label for="cityTo" class="form-label">To City</label>
+                <input id="cityTo" name="cityTo" type="text" class="form-control form-control-sm"   autocomplete="off" >
+              </div>
+
+              <div class="col-md-12">
+                <button class="button3 W-100" id="submitBtn" type="submit">SUBMIT </button>
+              </div>
+            </div>
+              </form>
+          </div>
+          <div class="col-md-5 p-5 hide-box">
+
+           <img src="/Assets/2.png" class="img-fluid" alt="">          
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+
+    
+    <section class="contact-section" id="contact">
+    <h6>✨ Get in touch</h6>
+    <h2>We want to share our location</h2>
+    <p class="text-center" style="font-weight: 600 !important;">to find us easily.</p>
+
+    <div class="contact-cards">
+      <!-- Office address -->
+      <div class="card1">
+        <div class="card-icon text-center">
+
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1" stroke="currentColor" class="size-3">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+  <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
+</svg>
+
+          
+   
+</div>
+        <h3 class="title">Office address</h3>
+        <p class="text-center"><a href=""  style="font-size: 14px !important;">Roypettah, Chennai</a></p>
+      </div>
+
+      <!-- Telephone number -->
+      <div class="card1">
+        <div class="card-icon text-center"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1" stroke="currentColor" class="size-3">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 0 0 2.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 0 1-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 0 0-1.091-.852H4.5A2.25 2.25 0 0 0 2.25 4.5v2.25Z" />
+</svg>
+</div>
+        <h3 class="title">Telephone number</h3>
+        <p class="text-center"><a href=""  style="font-size: 14px !important;">+91-9629108882</a> <br> <a href=""  style="font-size: 14px !important;"> +91-9629107743</a></p>
+      </div>
+
+      <!-- Mail address -->
+      <div class="card1">
+        <div class="card-icon text-center"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1" stroke="currentColor" class="size-3">
+  <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0L3.32 8.91a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+</svg></div>
+        <h3 class="title">Mail address</h3>
+        <p class="text-center"  style="font-size: 14px !important;"><a href="mailto:vigneswaran162@gmail.com">vigneswaran162@gmail.com</a></p>
+      </div>
+    </div>
+  </section>
+
+
+
+ 
+
+  </main>
+<footer class="px-5 py-4">
+  <div class="logo" style="background-color: transparent !important;">
+
+        <a class="navbar-brand"  style="background-color: transparent !important; color:#fff;" ><img width="30" height="30"
+            src="/Assets/logo.png" alt="broom" /> homix</a>
+
+  </div>
+
+  <div class="quick-links">
+    <div  style="background-color: transparent !important;">
+          <h6 class="quicks">Quick Links</h6>
+    </div>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Services</a>
+    <a href="#">Contact</a>
+  </div>
+
+    <div class="social-btn"  style="background-color: transparent !important;">
+        <div style="background-color: transparent !important;">
+          <h6 class="follow">Follow US</h6>
+    </div>
+        <div class="social-media" >
+    <a href="https://facebook.com" target="_blank" class="social-icon">
+      <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://twitter.com" target="_blank" class="social-icon">
+      <i class="fab fa-youtube"></i>
+    </a>
+    <a href="https://instagram.com" target="_blank" class="social-icon">
+      <i class="fab fa-instagram"></i>
+    </a>
+  </div>
+    </div>
+</footer>
+
+  <script>
+
+
+     const dateInput = document.getElementById('Date');
+  const today = new Date().toISOString().split('T')[0]; 
+  dateInput.setAttribute('min', today);
+
+    document.getElementById('QuoteBtn').addEventListener('click', function() {
+    document.getElementById('Quote').scrollIntoView({ behavior: 'smooth' });
+  });
+
+
+
+  const serviceSelect = document.getElementById('service');
+  const cityToDiv = document.getElementById('cityToDiv');
+
+ 
+  cityToDiv.style.display = 'none';
+
+  serviceSelect.addEventListener('change', function() {
+    const selected = this.value.toLowerCase();
+
+
+    if (selected.includes('packing') || selected.includes('shifting')) {
+      cityToDiv.style.display = 'block';
+    } else {
+      cityToDiv.style.display = 'none';
+      document.getElementById('cityTo').value = ''; 
+    }
+  });
+
+
+
+
+const WEB_APP_URL = "https://script.google.com/macros/s/AKfycbzVYbOyUDP2BofaD05GRrXwQTZ4izgCOdGWcL6-7TWJIcAPOesbZ8vgGYjgNEkB0OAq/exec";
+
+async function submitForm(e) {
+  e.preventDefault();
+  const btn = document.getElementById('submitBtn');
+
+  btn.disabled = true;
+  btn.textContent = 'Sending...';
+
+  const payload = {
+    name: document.getElementById('name').value.trim(),
+    Date: document.getElementById('Date').value.trim(),
+    cityFrom: document.getElementById('cityFrom').value.trim(),
+    cityTo: document.getElementById('cityTo').value.trim(),
+    service: document.getElementById('service').value,
+    mobile: document.getElementById('mobile').value.trim()
+  };
+
+  try {
+    await fetch(WEB_APP_URL, {
+      method: 'POST',
+      mode: 'no-cors',  
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
+    alert('Successfully booked! We will contact you shortly.');
+    document.getElementById('bookingForm').reset();
+
+  } catch (err) {
+    btn.textContent = 'Failed Booking';
+    console.error(err);
+    alert('❌ Failed to send booking. Please try again later.');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Submit Booking';
+  }
+}
+
+
+  </script>
+
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+    crossorigin="anonymous"></script>
+
+
+</body>
+
+</html>
+
+
+  <!-- <div class="grid-contain-1">
+              <div class="card" style="height: 200px !important;">
+                <h2><i class="fa-solid fa-phone"></i></h2>
+                <p style="font-size: 16px !important;" class="text-muted mt-4">+91 9629108882 <br> +91 9629108882 </p>
+              </div>
+
+              <div class="card" style="height: 200px !important;">
+                <h2><i class="fa-solid fa-location-dot"></i></h2>
+                <p>437,valluvarnagar 3rd strret <br> Annathanapatti <br> salem-2</p>
+
+              </div>
+
+              <div class="card" style="height: 200px !important;">
+                <h2><i class="fa-solid fa-envelope"></i></h2>
+                <p style="font-size: 16px !important;" class="text-muted mt-4">vigneswaran162@gmail.com <br>
+                  homixsupport@gmail.com </p>
+              </div>
+           
+            </div> -->
