@@ -681,11 +681,15 @@ footer .social-icon i:hover {
   right: 30px !important;
   cursor: pointer !important;
   z-index: 9999 !important;
-  background-color: transparent !important;
-}
-.whatsapp img{
   background: transparent !important;
 }
+.whatsapp a{
+  background: transparent !important;
+}
+.whatsapp a img{
+  background: transparent !important;
+}
+
 
 .service-title{
   color: #555555 !important;
