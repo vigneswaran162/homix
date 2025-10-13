@@ -684,6 +684,19 @@ footer .social-icon i:hover {
   background: transparent !important;
 }
 
+.service-title{
+  color: #555555 !important;
+}
+.service-title span{
+  color: #926DDE !important;
+}
+.cleaning-title{
+  color: #555555 !important;
+}
+.cleaning-title span{
+  color: #31e77d !important;
+}
+
 @media (max-width: 568px) {
 
   .home-content{
@@ -864,8 +877,12 @@ footer {
 .service-title{
   font-size: 14px !important;
   letter-spacing: 0px !important;
+  color: #926DDE !important;
 }
-
+.cleaning-title{
+    font-size: 14px !important;
+  letter-spacing: 0px !important;
+}
 
 .button {
   font-size: 10px !important;
@@ -974,3 +991,29 @@ footer {
 }
 
 }
+
+
+.circle {
+  width: 48px;
+  height:48px;
+  border-radius: 50%;
+  box-shadow: 0px 0px 1px 1px #0000001a;
+  background:  transparent !important;
+}
+
+.pulse {
+  animation: pulse-animation 2s infinite;
+    background:  transparent !important;
+}
+
+@keyframes pulse-animation {
+  0% {
+    box-shadow: 0 0 0 0px rgba(0, 0, 0, 0.2);
+        background:  transparent !important;
+  }
+  100% {
+    box-shadow: 0 0 0 20px rgba(0, 0, 0, 0);
+        background:  transparent !important;
+  }
+}
+
