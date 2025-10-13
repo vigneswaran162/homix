@@ -814,9 +814,55 @@ footer {
 }
 
 .card .card__title{
-  font-size: 14px !important;
+  font-size: 16px !important;
 }
 .card .card__description{
-  font-size: 10px !important;
+  font-size: 12px !important;
 }
+
+.btn-read {
+  width: 100% !important;
+ display: inline-block !important;
+ padding: 0.2rem !important;
+ font-size: 10px;
+ font-weight: 700 !important;
+ color:#333 !important;
+ border: 2px solid #333 !important;
+ cursor: pointer;
+ position: relative;
+ background-color: transparent !important;
+ text-decoration: none;
+ overflow: hidden;
+ z-index: 1;
+ font-family: inherit;
+ border-radius: 5px !important;
+ letter-spacing: 2px !important;
+}
+
+.btn-read::before {
+ content: "";
+ position: absolute;
+ left: 0;
+ top: 0;
+ width: 100%;
+ height: 100%;
+ background-color: #8e2de2  !important;
+ border: 2px solid #8e2de2 !important;
+ color: #E5E7EB !important;
+ transform: translateX(-100%) !important;
+ transition: all .3s !important;
+ z-index: -1 !important;
+}
+
+.btn-read:hover::before {
+ transform: translateX(0) !important;
+  border: none !important;
+ color: #E5E7EB !important;
+}
+
+.service-title{
+  font-size: 14px !important;
+  letter-spacing: 0px !important;
+}
+
 }
