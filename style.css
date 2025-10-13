@@ -25,10 +25,10 @@ html {
 
 
 
-.nav-link .active{
-  text-decoration:underline !important;
+.nav-link.active {
+   transform: scale(1.1);
+  color: #926DDE !important; 
 }
-
 
 .navbar-nav .nav-link:hover {
   transform: scale(1.1);
@@ -672,6 +672,17 @@ footer .social-icon i:hover {
  color: #E5E7EB !important;
 }
 
+.whatsapp {
+  position: fixed !important;
+  bottom: 40px !important;
+  right: 30px !important;
+  cursor: pointer !important;
+  z-index: 9999 !important;
+  background-color: transparent !important;
+}
+.whatsapp img{
+  background: transparent !important;
+}
 
 @media (max-width: 568px) {
 
@@ -721,6 +732,7 @@ h5 {
   display: flex;
   align-items: center;
   justify-content: center;
+  padding: 20px !important;
 }
 
 
@@ -799,5 +811,12 @@ footer {
 }
 .social-btn i{
   font-size: 14px !important;
+}
+
+.card .card__title{
+  font-size: 14px !important;
+}
+.card .card__description{
+  font-size: 10px !important;
 }
 }
