@@ -12,8 +12,9 @@
   <link rel="stylesheet" href="style.css">
 
   <title>HOMIX</title>
-  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-  <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&libraries=places"></script>
+ <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css" />
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
 
 </head>
 
@@ -150,7 +151,7 @@
     <section id="services">
       <div class="container p-5 mt-5">
         <div class="row text-center">
-          <h2 class="mb-5">Our Services</h2>
+          <h2 class="mb-5">Our <span style="color: #2ecc71;">Services</span></h2>
           <div class="col-md-12 grid-contain ">
             <div class="card">
               <img src="/Assets/shifting.jpg" class="img-fluid" alt="">
@@ -229,7 +230,7 @@
           </div> -->
           </div>
           <div class="col-md-7 mt-3">
-            <h3 class="mb-3">About Us</h3>
+            <h3 class="mb-3">About <span style="color: #926DDE ;">Us</span></h3>
             <p class="text">
               We are a team of dedicated experts passionate about making your home cleaner, fresher, and your move
               completely stress-free. Our goal is simple — to give you peace of mind while we take care of the hard
@@ -263,7 +264,7 @@
         <div class="row d-flex align-items-center justify-content-center">
 
           <div class="col-md-5">
-            <h3 class="mb-3">Get A Free Quote</h3>
+            <h3 class="mb-3">Get A Free <span style="color: #2ecc71;">Quote</span></h3>
 
               <form id="bookingForm" onsubmit="return submitForm(event)">
             <div class="row">
@@ -326,6 +327,57 @@
     </section>
 
 
+    <section class="work-process py-5">
+    <div class="container text-center">
+      <p class="process-subtitle text-center">OUR WORK PROCESS</p>
+      <h3 class="process-title">
+        Reliable moving services built <br> <span>around you</span>
+      </h3>
+
+      <div class="row justify-content-center mt-5">
+        <!-- Step 1 -->
+        <div class="col-md-3 col-sm-6 process-step">
+          <div class="circle">
+            <i class="bi bi-chat-dots"></i>
+            <div class="step-number">1</div>
+          </div>
+          <h5>Get A Quote</h5>
+          <p>Instant, transparent pricing for your next move.</p>
+        </div>
+
+        <!-- Step 2 -->
+        <div class="col-md-3 col-sm-6 process-step">
+          <div class="circle">
+            <i class="bi bi-calendar-event"></i>
+            <div class="step-number">2</div>
+          </div>
+          <h5>Plan Your Move</h5>
+          <p>Set the timeline, we’ll handle the logistics.</p>
+        </div>
+
+        <!-- Step 3 -->
+        <div class="col-md-3 col-sm-6 process-step">
+          <div class="circle">
+            <i class="bi bi-box-seam"></i>
+            <div class="step-number">3</div>
+          </div>
+          <h5>Safe & Secure Moving</h5>
+          <p>Your belongings are protected every step of the way.</p>
+        </div>
+
+        <!-- Step 4 -->
+        <div class="col-md-3 col-sm-6 process-step">
+          <div class="circle">
+            <i class="bi bi-globe2"></i>
+            <div class="step-number">4</div>
+          </div>
+          <h5>Unpack & Settle In</h5>
+          <p>We don’t stop until you’re comfortably home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
 
     
     <section class="contact-section" id="contact">
@@ -370,6 +422,109 @@
       </div>
     </div>
   </section>
+  
+  <section>
+ 
+         <div class="container my-5">
+        <div class="col-md-12 text-center">
+            <h3 class="customer">Words from  <span>our customers</span></h3>
+           
+        </div>
+        <div class="swiper mySwiper my-5">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide p-4">
+              <div class="cont d-flex ">
+                <div class="img-r d-flex" >
+                 <div class="img ">
+                 
+                 </div>
+                 <div class="pro">
+                   <span class="ms-2">vigneswaran</span>
+                 </div>
+                 
+                </div>
+                <div class="star ms-auto mb-4">
+                  <h6><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h6>
+                </div>
+              </div>
+              <div class="rev">
+               <p class="rev-c"> <span class="h6"> <i class="fa-solid fa-quote-left"></i> </span>  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem autem consectetur a dolorum. Dolores mollitia, doloribus quaerat nulla sunt  <span class="h6"> <i class="fa-solid fa-quote-right"></i></span></p>
+              
+              </div>
+            </div>
+            <div class="swiper-slide p-4">
+              <div class="cont d-flex ">
+                <div class="img-r d-flex" >
+                 <div class="img ">
+
+                 </div>
+                 <div class="pro">
+                   <span class="ms-2">nandha kumar</span>
+                 </div>
+                 
+                </div>
+                <div class="star ms-auto mb-4">
+                  <h6><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half"></i></h6>
+                </div>
+              </div>
+              <div class="rev">
+               <p class="rev-c"> <span class="h6"> <i class="fa-solid fa-quote-left"></i> </span>  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem autem consectetur a dolorum. Dolores mollitia, doloribus quaerat nulla sunt  <span class="h6"> <i class="fa-solid fa-quote-right"></i></span></p>
+              
+              </div>
+            </div>
+            <div class="swiper-slide p-4">
+              <div class="cont d-flex ">
+                <div class="img-r d-flex" >
+                 <div class="img ">
+         
+                 </div>
+                 <div class="pro">
+                   <span class="ms-2">vetriselvan</span>
+                 </div>
+                 
+                </div>
+                <div class="star ms-auto mb-4">
+                  <h6><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h6>
+                </div>
+              </div>
+              <div class="rev">
+               <p class="rev-c"> <span class="h6"> <i class="fa-solid fa-quote-left"></i> </span>  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem autem consectetur a dolorum. Dolores mollitia, doloribus quaerat nulla sunt  <span class="h6"> <i class="fa-solid fa-quote-right"></i></span></p>
+              
+              </div>
+            </div>
+            <div class="swiper-slide p-4">
+              <div class="cont d-flex ">
+                <div class="img-r d-flex" >
+                 <div class="img ">
+          
+                 </div>
+                 <div class="pro">
+                   <span class="ms-2">Thannu</span>
+                 </div>
+                 
+                </div>
+                <div class="star ms-auto mb-4">
+                  <h6><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></h6>
+                </div>
+              </div>
+              <div class="rev">
+               <p class="rev-c"> <span class="h6"> <i class="fa-solid fa-quote-left"></i> </span>  Lorem ipsum dolor, sit amet consectetur adipisicing elit. Quidem autem consectetur a dolorum. Dolores mollitia, doloribus quaerat nulla sunt  <span class="h6"> <i class="fa-solid fa-quote-right"></i></span></p>
+              
+              </div>
+            </div>
+          
+          
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+    
+  
+  </section>
+
+
+
   </main>
 <footer class="px-5 py-4">
   <div class="logo" style="background-color: transparent !important;">
@@ -406,7 +561,7 @@
   </div>
     </div>
 </footer>
-
+  <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
   <script>
 
 
@@ -479,6 +634,35 @@ async function submitForm(e) {
   }
 }
 
+
+
+
+var swiper = new Swiper(".mySwiper", {
+            slidesPerView: 1,
+            spaceBetween: 10,
+            pagination: {
+              el: ".swiper-pagination",
+              clickable: true,
+            },
+            breakpoints: {
+              "@0.00": {
+                slidesPerView: 1,
+                spaceBetween: 10,
+              },
+              "@0.75": {
+                slidesPerView: 1,
+                spaceBetween: 20,
+              },
+              "@1.00": {
+                slidesPerView: 3,
+                spaceBetween: 40,
+              },
+              "@1.50": {
+                slidesPerView: 3,
+                spaceBetween: 50,
+              },
+            },
+          });
 
   </script>
 
