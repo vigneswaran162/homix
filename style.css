@@ -50,7 +50,10 @@ html {
   font-weight: 1000;
   letter-spacing: 1px !important;
   font-size: 24px !important;
-    color: #8e2de2 !important;
+  color: #926DDE !important;
+}
+.navbar-brand i {
+ color: #1F2937 !important;
 }
 
 section .section {
